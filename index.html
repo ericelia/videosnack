@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VideoSnack</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #000;
+      color: #fff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .wordmark {
+      font-size: 1.1rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: #008cb4;
+      margin-bottom: 20px;
+    }
+
+    .player-wrap {
+      width: 100%;
+      max-width: 860px;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .player-wrap iframe {
+      width: 100%;
+      border: none;
+      aspect-ratio: 16 / 9;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="wordmark">VideoSnack</div>
+  <div class="player-wrap">
+    <iframe
+      src="https://player.mux.com/W00SPRZy6epfx85p02D24Cdcx500ZvbHlTM?metadata-video-title=Sea+lion+frenzy&video-title=Sea+lion+frenzy&accent-color=%23008cb4&primary-color=%23ffffff&secondary-color=%23000000"
+      allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
+      allowfullscreen
+    ></iframe>
+  </div>
+</body>
+</html>
